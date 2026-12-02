@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContactHub | Contact Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>ContactHub</h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#contacts">All Contacts</a>
+                <a href="#contacts">Favorites</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Contact Management System</p>
+                <small>Version 1.0</small>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header>
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Manage your contacts in one place.</p>
+                </div>
+
+                <button id="addContactBtn">+ Add Contact</button>
+            </header>
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div class="stat-card">
+                    <h3>Total Contacts</h3>
+                    <h2 id="totalContacts">0</h2>
+                    <p>All saved contacts</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Favorites</h3>
+                    <h2 id="favoriteCount">0</h2>
+                    <p>Your favorite people</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Recent Contacts</h3>
+                    <h2 id="recentContacts">0</h2>
+                    <p>Latest 5 contacts</p>
+                </div>
+
+            </section>
+
+            <!-- Contacts -->
+            <section class="contacts-section" id="contacts">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>All Contacts</h2>
+                        <p>View and manage your saved contacts.</p>
+                    </div>
+                </div>
+
+                <div class="contact-controls">
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search by name, email or phone..."
+                    >
+
+                    <button id="showFavoritesBtn">★ Show Favorites</button>
+
+                    <button id="showAllBtn">Show All Contacts</button>
+
+                    <button id="exportBtn">📥 Export Contacts</button>
+
+                </div>
+
+                <div class="table-container">
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Favorite</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="contactTable">
+                            <!-- Contacts loaded using JavaScript -->
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </section>
+
+            <!-- About -->
+            <section class="about-section" id="about">
+                <h2>About ContactHub</h2>
+                <p>
+                    ContactHub is a contact management system
+                    developed using HTML, CSS, JavaScript
+                    and C++ backend.
+                </p>
+            </section>
+
+            <footer>
+                <p>© 2026 ContactHub | Contact Management System</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
