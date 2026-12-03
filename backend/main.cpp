@@ -1,8 +1,8 @@
-
 #include <iostream>
 #include <fstream>
 #include <vector>
 #include <string>
+#include <cstdlib>
 #include "httplib.h"
 #include "json.hpp"
 
@@ -243,7 +243,13 @@ int main() {
     cout << "API:    http://localhost:8080/api/contacts" << endl;
     cout << "Backend is running..." << endl;
 
-    server.listen("localhost", 8080);
+    int port = 8080;
+
+if (getenv("PORT")) {
+    port = stoi(getenv("PORT"));
+}
+
+server.listen("0.0.0.0", port);
 
     return 0;
 }
